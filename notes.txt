@@ -1,0 +1,10 @@
+Retrieval-Augmented Generation (RAG) improves AI answers by connecting models to external data.
+Instead of relying only on training data, the system searches a knowledge base first.
+Large documents are too big to send to an AI model all at once.
+To solve this, developers split long files into smaller pieces called chunks.
+Chunking helps the search system find the exact paragraph needed to answer a question.
+Common chunking strategies split text by character count, word count, or paragraphs.
+Keeping chunks around 100 to 500 characters makes search fast and accurate.
+Once relevant chunks are found, they are added directly into the AI prompt.
+This reduces hallucinations and keeps responses grounded in real facts.
+Learning how to read and split text files in Python is the first step to building RAG apps.
